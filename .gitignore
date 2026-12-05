@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+
+# 数据目录（含评论原文与向量，按方案 2 不上传）
+Data/
+
+# 临时脚本
+_tmp_*.py
