@@ -45,9 +45,8 @@ Src/
 
 Experiments/          # 各阶段产物（CSV / npy / PNG）
 ├── cleaning/         # 清洗留痕（删去的样本、复查清单）
-├── embedding/        # 向量
 ├── clustering/
-│   ├── 01_stability/
+│   ├── 01_stability/        # 本地生成，未入库（K 扫描与一级标签）
 │   └── 02_interpretability/
 │       ├── atomic/          # 23 个原子簇
 │       ├── final_topics/    # 14 个最终主题
