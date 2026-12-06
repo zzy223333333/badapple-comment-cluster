@@ -28,3 +28,34 @@ Experiments/clustering/02_interpretability/level2d_domain0_cluster0/
 Experiments/clustering/02_interpretability/level3_domain1_cluster0_km/
 Experiments/clustering/02_interpretability/loose_topics/k3/
 Experiments/clustering/02_interpretability/loose_topics/k4/
+
+# 本地归档（移出仓库的历史产物）
+_archive/
+
+# atomic 目录只跟踪 manifest 中的 23 个簇文件与两个汇总文件，历史遗留文件仅保留在本地
+Experiments/clustering/02_interpretability/atomic/*.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_00_n272.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_01_n174.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_02_n81.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_03_n79.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_04_n63.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_05_n57.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_06_n52.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_07_n51.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_08_n47.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_09_n46.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_10_n39.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_11_n37.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_12_n34.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_13_n31.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_14_n30.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_15_n24.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_16_n20.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_17_n17.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_18_n17.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_19_n16.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_20_n16.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_21_n15.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_22_n15.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_manifest.csv
+!Experiments/clustering/02_interpretability/atomic/atomic_intra_lt_0.4.csv
