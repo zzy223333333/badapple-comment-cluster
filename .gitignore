@@ -12,3 +12,19 @@ Data/
 
 # 临时脚本
 _tmp_*.py
+
+# 过程产物（本地保留，不入库）
+Experiments/clustering/00_center/
+Experiments/clustering/01_stability/
+Experiments/clustering/02_interpretability/level1_k5/
+Experiments/clustering/02_interpretability/level1_k5_keywords.csv
+Experiments/clustering/02_interpretability/level1_labels_k5.npy
+Experiments/clustering/02_interpretability/phase2_level1_K_scan.csv
+Experiments/clustering/02_interpretability/level2b_domain0_k5/
+Experiments/clustering/02_interpretability/level2b_domain0_scan.csv
+Experiments/clustering/02_interpretability/level2b_domain1_k5/
+Experiments/clustering/02_interpretability/level2b_domain1_scan.csv
+Experiments/clustering/02_interpretability/level2d_domain0_cluster0/
+Experiments/clustering/02_interpretability/level3_domain1_cluster0_km/
+Experiments/clustering/02_interpretability/loose_topics/k3/
+Experiments/clustering/02_interpretability/loose_topics/k4/
